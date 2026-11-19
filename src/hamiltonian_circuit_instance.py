@@ -22,7 +22,7 @@ class HamiltonianCircuitInstance:
         return self._edges
 
     def add_vertex(self, name: str) -> None:
-        self.vertices.append(name)
+        self._vertices.append(name)
 
     def add_edge(self, first_vertex: str, second_vertex: str) -> None:
         self._edges.append((first_vertex, second_vertex))
